@@ -4,6 +4,7 @@
     "build": "tsc",
     "start": "node dist/server.js"
   },
+  "type": "module",
   "dependencies": {
     "@types/bcryptjs": "^2.4.6",
     "@types/cors": "^2.8.19",
